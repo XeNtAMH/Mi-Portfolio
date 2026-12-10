@@ -66,6 +66,15 @@ export const skillGroups = [
 // ============================================================
 export const projectsBase = [
   {
+    id: "cubaplace",
+    name: "CubaPlace",
+    image: "/projects/cubaplace.png",
+    category: "fullstack",
+    tech: ["react", "django", "postgresql", "supabase"],
+    demo: "https://cubaplace.pedroglzzz08.workers.dev/",
+    repo: "https://github.com/XeNtAMH/CubaPlace",
+  },
+  {
     id: "mels-creations",
     name: "Mel's Creations",
     image: "/projects/mel.png",
@@ -126,8 +135,8 @@ export const content = {
       ctaContact: "Contáctame",
     },
     stats: [
-      { value: 4, suffix: "", label: "Proyectos desplegados" },
-      { value: 2, suffix: "", label: "Apps full-stack" },
+      { value: 5, suffix: "", label: "Proyectos desplegados" },
+      { value: 3, suffix: "", label: "Apps full-stack" },
       { value: 2, suffix: "", label: "Idiomas (ES / EN C2)" },
       { value: 100, suffix: "%", label: "Diseño responsive" },
     ],
@@ -166,6 +175,11 @@ export const content = {
       imagePlaceholder: "Captura pendiente",
       filters: { all: "Todos", frontend: "Frontend", fullstack: "Full-stack" },
       items: {
+        cubaplace: {
+          type: "Marketplace inmobiliario",
+          description:
+            "Marketplace full-stack para comprar, vender y alquilar casas, apartamentos y terrenos en Cuba. Catálogo público sin registro, contacto directo por WhatsApp, planes de suscripción para vendedores, moderación desde un panel de administración y app Android.",
+        },
         "mels-creations": {
           type: "Catálogo de productos",
           description:
@@ -257,8 +271,8 @@ export const content = {
       ctaContact: "Contact me",
     },
     stats: [
-      { value: 4, suffix: "", label: "Deployed projects" },
-      { value: 2, suffix: "", label: "Full-stack apps" },
+      { value: 5, suffix: "", label: "Deployed projects" },
+      { value: 3, suffix: "", label: "Full-stack apps" },
       { value: 2, suffix: "", label: "Languages (ES / EN C2)" },
       { value: 100, suffix: "%", label: "Responsive design" },
     ],
@@ -297,6 +311,11 @@ export const content = {
       imagePlaceholder: "Screenshot pending",
       filters: { all: "All", frontend: "Frontend", fullstack: "Full-stack" },
       items: {
+        cubaplace: {
+          type: "Real-estate marketplace",
+          description:
+            "Full-stack marketplace to buy, sell and rent houses, apartments and land in Cuba. Public catalog with no sign-up, direct WhatsApp contact, seller subscription plans, an admin moderation panel and an Android app.",
+        },
         "mels-creations": {
           type: "Product catalog",
           description:
